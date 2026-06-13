@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8' />
+  <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+  <title>SAMSUNG Dashboard</title>
+  <link rel='preconnect' href='https://fonts.googleapis.com'>
+  <link rel='preconnect' href='https://fonts.gstatic.com' crossorigin>
+  <link href='https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap' rel='stylesheet'>
+  <link rel='stylesheet' href='styles.css'>
+</head>
+<body>
+  <div class="bg-ornament" aria-hidden="true">
+    <!-- decorative gradient blob SVG -->
+    <svg viewBox="0 0 800 400" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="g1" x1="0" x2="1">
+          <stop offset="0%" stop-color="#5f5fff" stop-opacity="0.18" />
+          <stop offset="100%" stop-color="#ff7b7b" stop-opacity="0.12" />
+        </linearGradient>
+      </defs>
+      <path d="M0 0 C150 120 350 -40 800 80 L800 400 L0 400 Z" fill="url(#g1)"></path>
+    </svg>
+  </div>
+  <header>
+    <div class='logo'>SAMSUNG DASHBOARD</div>
+    <nav>
+      <a id='dashboardLink' href='#dashboard'>Dashboard</a>
+      <a href='#top-picks'>Top Picks</a>
+      <a href='#filter-panel'>Filter</a>
+    </nav>
+  </header>
+
+  <section class='welcome' id='welcome'>
+    <div class='hero-card'>
+      <div class='hero-copy'>
+        <h1>SAMSUNG</h1>
+        <p class='hero-tagline'><strong>Innovation for a Better Experience</strong></p>
+        <p>Temukan teknologi, fitur, dan solusi Samsung dalam satu platform. Mulai perjalanan Anda dengan menjelajahi halaman ini dan masuk ke dashboard utama.</p>
+        <div class='hero-summary'>
+          <div class='hero-pill'>
+            <strong>407</strong>
+            <span>Models Listed</span>
+          </div>
+          <div class='hero-pill'>
+            <strong>8</strong>
+            <span> Interactive Charts</span>
+          </div>
+          <div class='hero-pill'>
+            <strong>100%</strong>
+            <span>Responsive</span>
+          </div>
+        </div>
+        <div class='hero-actions'>
+          <button id='welcomeBtn' class='cta-button'>Explore Dashboard </button>
+          <button id='scrollDown' class='secondary-btn'>Pelajari Lebih</button>
+        </div>
+      </div>
+      <div class='hero-visual'>
+        <div class='hero-display'>
+          <div class='hero-brand-bar'>
+            <div class='brand-badge'>SAMSUNG</div>
+            <span>Brand Highlights</span>
+          </div>
+
+          <div class='hero-card-mini'>
+            <span class='mini-label'>Trending</span>
+            <div class='product-collage'>
+              <img id='heroProductThumb1' class='collage-back' src='' alt='Samsung product image'>
+              <img id='heroProductThumb2' class='collage-mid' src='' alt='Samsung product image'>
+              <img id='heroProductThumb3' class='collage-front' src='' alt='Samsung product image'>
+            </div>
+          </div>
+
+          <div class='hero-callout'>
+            <span>Interactive Data</span>
+            <strong>Smart Samsung Insights</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class='feature-strip reveal-on-scroll'>
+    <div class='feature-card'>
+      <div class='feature-icon'>⚡</div>
+      <h3>Instant Filter</h3>
+      <p>Pilih model berdasarkan RAM, layar, penyimpanan, atau Android version dengan satu klik.</p>
+    </div>
+    <div class='feature-card'>
+      <div class='feature-icon'>📈</div>
+      <h3>Smart Analytics</h3>
+      <p>Visualisasikan tren harga, baterai, dan rating dalam tampilan yang mudah dibaca.</p>
+    </div>
+    <div class='feature-card'>
+      <div class='feature-icon'>✨</div>
+      <h3> Clean UI</h3>
+      <p>Desain gelap minimalis yang dirancang untuk fokus pada data dan pengalaman pengguna.</p>
+    </div>
+  </section>
+
+  <section class='gallery reveal-on-scroll' id='gallery'>
+    <div class='section-title'>
+      <div>
+        <h2>Product Gallery</h2>
+        <p>Telusuri beberapa produk unggulan Samsung. Gunakan tombol atau geser untuk melihat lebih banyak.</p>
+      </div>
+    </div>
+
+    <div class="carousel" aria-roledescription="carousel">
+      <button class="carousel-btn prev" aria-label="Sebelumnya">‹</button>
+      <div class="carousel-track-container">
+        <ul class="carousel-track">
+          <!-- slides will be injected by script.js using mobileData -->
+        </ul>
+      </div>
+      <div class="carousel-indicators" aria-hidden="false"></div>
+      <div class="carousel-thumbs" aria-hidden="false"></div>
+      <button class="carousel-btn next" aria-label="Berikutnya">›</button>
+    </div>
+  </section>
+
+  <section class='intro' id='intro'>
+    <div class='intro-card'>
+      <div class='intro-body'>
+        <span class='eyebrow'>About This Dashboard</span>
+        <h2>Lebih dulu lihat fitur dan data sebelum masuk ke dashboard</h2>
+        <p>Ini adalah halaman pengantar. Anda dapat menelusuri fitur utama, statistik singkat, dan manfaat Samsung sebelum masuk ke dashboard data penuh.</p>
+        <div class='intro-grid intro-highlights'>
+          <div class='feature-box'>
+            <div class="icon-wrap" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3l7 7-7 7-7-7 7-7z" stroke="#b8b8ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Dashboard Instan</h3>
+            <p>Langsung ke insight utama tanpa perlu membaca tabel panjang.</p>
+          </div>
+          <div class='feature-box'>
+            <div class="icon-wrap" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h4l3-5 5 10" stroke="#b8b8ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 19h10" stroke="#b8b8ff" stroke-width="1.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Tren Visual</h3>
+            <p>Visualisasi harga dan baterai membuat pola lebih gampang dilihat.</p>
+          </div>
+          <div class='feature-box'>
+            <div class="icon-wrap" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 5l2 5 5 .7-4 3.5 1 5-4.5-2.4L7 19l1-5-4-3.5 5-.7 2-5z" stroke="#b8b8ff" stroke-width="1.5" stroke-linejoin="round" fill="none"/></svg>
+            </div>
+            <h3>Top Picks</h3>
+            <p>Panduan model terbaik berdasarkan rating dan value.</p>
+          </div>
+        </div>
+        <div class='highlight-blocks'>
+          <div class='highlight-card'>
+            <strong>Visual Choices</strong>
+            <p>Setiap titik data punya arti — jadi kamu bisa memilih tanpa tebak-tebakan.</p>
+          </div>
+          <div class='highlight-card highlight-alt'>
+            <strong>Smart Filter</strong>
+            <p>Filter pintar membantu temukan model yang cocok dengan kebutuhanmu.</p>
+          </div>
+        </div>
+        <button id='openDashboard' class='cta-button'>Lihat Dashboard</button>
+      </div>
+      <div class='intro-image'>
+        <div class='intro-preview'>
+          <img src='https://www.logo.wine/a/logo/Samsung/Samsung-Logo.wine.svg' alt='Samsung logo' class='intro-brand-logo'>
+          <div class='preview-text'>
+            <span>Dashboard Preview</span>
+            <strong>Satu dashboard. Semua yang kamu butuhkan untuk memilih Samsung terbaik.</strong>
+        </div>
+        <div class='preview-features'>
+            <div class='preview-item'>Smart filter multi-kategori</div>
+            <div class='preview-item'>Price & battery charts</div>
+            <div class='preview-item'>Top Picks — value terbaik</div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class='dashboard hidden' id='dashboard'>
+    <section class='section-title'>
+      <div>
+        <h2>Ringkasan Data Samsung</h2>
+        <p>Temukan produk terbaik, kategori populer, dan statistik harga dari <strong>407 model Samsung</strong>.</p>
+      </div>
+      <div class='results'><h3><span id='resultCount'>0</span> produk ditampilkan</h3></div>
+    </section>
+
+    <div class='stats-grid'>
+      <div class='stat-card'><strong id='statTotal'>0</strong><span>Total Model</span></div>
+      <div class='stat-card'><strong id='statPrice'>-</strong><span>Rata-rata Harga</span></div>
+      <div class='stat-card'><strong id='statRating'>-</strong><span>Rata-rata Rating</span></div>
+      <div class='stat-card'><strong id='statBattery'>-</strong><span>Baterai Terbesar</span></div>
+    </div>
+
+    <section class='section-title dashboard-insight-title'>
+      <div>
+        <h2>Dashboard Insights</h2>
+        <p>Analisis data yang membantu memahami tren Samsung secara cepat: dari jenis layar paling populer hingga performa baterai dan nilai harga.</p>
+      </div>
+    </section>
+
+    <div class='insight-grid'>
+      <div class='insight-card insight-card--display'>
+        <div class='insight-icon'>📱</div>
+        <h3>Display Trends</h3>
+        <p>Melihat mana jenis layar yang paling sering muncul dalam katalog Samsung.</p>
+      </div>
+      <div class='insight-card insight-card--price'>
+        <div class='insight-icon'>💰</div>
+        <h3> Price Segments</h3>
+        <p>Distribusi harga untuk mengetahui kategori budget, midrange, dan flagship.</p>
+      </div>
+      <div class='insight-card insight-card--rating'>
+        <div class='insight-icon'>⭐</div>
+        <h3> Price Segments</h3>
+        <h3></h3>
+        <p>Membandingkan kualitas review dengan level harga untuk menilai nilai terbaik.</p>
+      </div>
+      <div class='insight-card insight-card--battery'>
+        <div class='insight-icon'>🔋</div>
+        <h3>Battery Efficiency</h3>
+        <p>Analisis model dengan baterai besar untuk pengguna yang butuh daya tahan lebih lama.</p>
+      </div>
+    </div>
+
+    <section class='section-title chart-section'>
+      <h2>Battery Efficiency</h2>
+      <p>Grafik ini menjelaskan pola harga, display, rating, dan korelasi baterai pada data Samsung.</p>
+    </section>
+
+    <div class='chart-grid'>
+      <div class='chart-card'>
+        <canvas id='displayChart' height='240'></canvas>
+        <p class='chart-caption'>Analisis distribusi jenis layar di koleksi Samsung.</p>
+      </div>
+      <div class='chart-card'>
+        <canvas id='priceChart' height='240'></canvas>
+        <p class='chart-caption'>Distribusi jumlah model dalam setiap rentang harga.</p>
+      </div>
+    </div>
+<div class="chart-card">
+
+   <div class="chart-header">
+      <span>Battery Analytics</span>
+      <strong>+24%</strong>
+   </div>
+
+   <canvas id="batteryCorrChart"></canvas>
+
+</div>
+    <div class='chart-grid three-column'>
+      <div class='chart-card'>
+        <canvas id='priceHistChart' height='240'></canvas>
+        <p class='chart-caption'>Histogram harga menampilkan sebaran nilai di seluruh dataset.</p>
+      </div>
+      <div class='chart-card'>
+        <canvas id='scatterChart' height='240'></canvas>
+        <p class='chart-caption'>Scatter plot harga vs rating untuk menilai hubungan kualitas dan biaya.</p>
+      </div>
+      <div class='chart-card'>
+        <canvas id='avgRamChart' height='240'></canvas>
+        <p class='chart-caption'>Rata-rata harga per kategori RAM menunjukkan nilai teratas.</p>
+      </div>
+    </div>
+
+    <div class='chart-grid three-column'>
+      <div class='chart-card'>
+        <canvas id='avgAndroidChart' height='240'></canvas>
+        <p class='chart-caption'>Rata-rata harga berdasarkan versi Android yang digunakan.</p>
+      </div>
+      <div class='chart-card'>
+        <canvas id='topScoreChart' height='240'></canvas>
+        <p class='chart-caption'>Peringkat model terbaik berdasarkan skor gabungan.</p>
+      </div>
+    </div>
+
+    <section class='section-title filter-section' id='filter-panel'>
+      <h2>Smart Filter </h2>
+      <p>Gunakan panel filter terpisah ini untuk memfokuskan hasil berdasarkan kebutuhan Anda.</p>
+    </section>
+
+    <div class='filters'>
+      <div><label for='searchInput'>Cari nama model</label><input id='searchInput' type='search' placeholder='Galaxy F23, A14, dsb.'></div>
+      <div><label for='filterDisplay'>Jenis Layar</label><select id='filterDisplay'></select></div>
+      <div><label for='filterStorage'>Kapasitas Penyimpanan</label><select id='filterStorage'></select></div>
+      <div><label for='filterRam'>RAM</label><select id='filterRam'></select></div>
+      <div><label for='filterAndroid'>Android Version</label><select id='filterAndroid'></select></div>
+      <div><label for='filterProcessor'>Processor</label><select id='filterProcessor'></select></div>
+      <div><label for='sortSelect'>Urutkan</label><select id='sortSelect'>
+          <option value='price-asc'>Harga terendah</option>
+          <option value='price-desc'>Harga tertinggi</option>
+          <option value='rating-desc'>Rating terbaik</option>
+          <option value='battery-desc'>Baterai terbesar</option>
+          <option value='camera-desc'>Kamera terbaik</option>
+        </select></div>
+    </div>
+
+<section id="top-n" class="section-title">
+  <h2>Top N Models</h2>
+  <p>Daftar model terbaik berdasarkan kombinasi rating & harga (skor gabungan).</p>
+</section>
+<div id="topList" class="card-grid" aria-live="polite"></div>
+
+    <section class='section-title' id='top-picks'>
+      <h2>Top Picks Samsung</h2>
+      <p>Perangkat unggulan teratas berdasarkan rating, baterai, dan harga terbaik.</p>
+    </section>
+
+    <div id='cardGrid' class='card-grid'></div>
+  </main>
+
+  <script src='https://cdn.jsdelivr.net/npm/chart.js'></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-zoom@2.0.1/dist/chartjs-plugin-zoom.min.js"></script>
+  <script src='script.js'></script>
+</body>
+</html>
